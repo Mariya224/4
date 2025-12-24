@@ -1,0 +1,16 @@
+{
+  "name": "Example NFT #1",
+  "description": "Это пример метаданных NFT. Замените на свои данные.",
+  "image": "https://example.com/image.png",
+  "attributes": [
+    {
+      "trait_type": "Color",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}
+
